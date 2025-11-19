@@ -1,0 +1,21 @@
+{
+  "name": "object-is-empty",
+  "version": "0.0.1",
+  "description": "Proposal + reference implementation for Object.isEmpty in JavaScript",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "mocha \"test/**/*.test.js\""
+  },
+  "keywords": [
+    "Object.isEmpty",
+    "proposal",
+    "polyfill"
+  ],
+  "author": "Cristian Mota <christianmota07@gmail.com>",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "chai": "^6.2.1",
+    "mocha": "^11.7.5"
+  }
+}

@@ -1,0 +1,21 @@
+# Node.js dependencies
+node_modules/
+
+# Build artifacts
+dist/
+coverage/
+
+# Environment / local config
+.env
+.env.*
+.vscode/
+.idea/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
